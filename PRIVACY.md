@@ -80,6 +80,7 @@ You can remove everything the Application keeps in your browser by removing the 
 ## Data Retention Policy
 
 * **Contests, your follows, entries and reports** are deleted automatically 30 days after a contest ends.
+* **Problems you report** are deleted 30 days after the Service Provider marks them dealt with, if their contest hasn't been deleted before then.
 * **What your contest tabs showed**, if you turned on Help improve Auto check-off, is deleted from reports after 30 days.
 * **Your account, contest history, daily progress, referral code and links for now** are kept until you delete your account. You can remove a link for now from your list at any time.
 * **To delete your account** and everything stored with it, open Settings from the Application's menu and use **Delete account** at the bottom. This deletes your account, the contests you follow, your links for now, your entries, contest history, daily progress and reports from the Service Provider's server at once, and clears your profile, and any second person's, from your browser and its synced copies. Any paid subscription is cancelled at the same time, with no further charges. If you can't sign in, email support@sweepfill.com from the address on your account, and the Service Provider will respond in a reasonable time.
