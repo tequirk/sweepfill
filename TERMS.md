@@ -22,6 +22,8 @@ The Application is a checklist that helps you keep track of sweepstakes you choo
 
 Each contest is governed by its own official rules, set by its sponsor. It is your responsibility to read them and to follow them, including who is eligible, how often you may enter, and how you may enter. The Application's summary of a contest, including its prizes, dates, eligibility and how often it can be entered, is provided for convenience, may be incomplete or out of date, and does not replace the official rules. If the two disagree, the official rules apply.
 
+Some sponsors' rules limit how you may enter, for example by requiring each entry to be typed by hand, or by banning automated or assisted entry. The Application's autofill fills in an entry form with your saved details for you to check and submit yourself, and whether you use it on a contest is your choice. The Service Provider does not check every contest's rules for such limits, and is not responsible if a sponsor rejects or disqualifies an entry, or bars you from a contest, because you used the Application to enter it.
+
 The Service Provider does not run any contest, pick winners, or award prizes, and makes no promise that you will win anything. Questions about a contest, an entry, or a prize belong with its sponsor. The Service Provider is not responsible for entries that are lost, late, rejected, or disqualified, including entries the Application did or did not check off.
 
 Do not use the Application for any contest you are not eligible to enter, or anywhere sweepstakes are not allowed.
