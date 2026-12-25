@@ -30,6 +30,8 @@ A free account can follow up to five running contests at a time.
 
 Today shows the contests you follow that are due, based on how often each contest's official rules let you enter. Open a contest, fill in the form and press submit yourself, then tick it off. The toolbar badge counts the contests still due.
 
+Some contests have no form and are entered by email or text. They're in their own group at the end of Today, and aren't part of a run. Open one to see who to write to and what to say. For an email, Sweepfill fills in your details: read it over in your own email app and send it yourself. Then tell Sweepfill you sent it. To leave these contests out of Discover, tick **Hide contests entered by email or text**.
+
 ## Auto Check-Off
 
 Turn on Auto check-off in **Settings** (in the menu) and Sweepfill will tick a contest off for you when it sees your entry went through, such as a "Thanks for entering" page. Your browser will ask you to allow Sweepfill on all sites, since a contest can confirm your entry on a different website from the one you entered on. Sweepfill only pays attention to tabs you open from Today.
