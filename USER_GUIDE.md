@@ -28,9 +28,11 @@ A free account can follow up to five running contests at a time.
 
 ## Entering Today's Contests
 
-Today shows the contests you follow that are due, based on how often each contest's official rules let you enter. Open a contest, fill in the form and press submit yourself, then tick it off. The toolbar badge counts the contests still due.
+Today shows the contests you follow that are due, based on how often each contest's official rules let you enter. They're in one list, in the order to enter them: last chances first, then your daily contests, biggest prize first. Press **Start entering** and Sweepfill opens them one at a time. Fill in the form and press submit yourself, then tick it off. To enter just one, open its page from the list. The toolbar badge counts the contests still due.
 
-Some contests have no form and are entered by email or text. They're in their own group at the end of Today, and aren't part of a run. Open one to see who to write to and what to say. For an email, Sweepfill fills in your details: read it over in your own email app and send it yourself. Then tell Sweepfill you sent it. To leave these contests out of Discover, tick **Hide contests entered by email or text**.
+Contests you can enter any time, and links Sweepfill doesn't have the details for yet, are under **Extras** at the end. They don't count toward today.
+
+Some contests have no form and are entered by email or text. When one comes up, Sweepfill shows who to write to and what to say. For an email, it fills in your details: read it over in your own email app and send it yourself. Then press **I sent it**. To leave these contests out of Discover, tick **Hide contests entered by email or text**.
 
 ## Auto Check-Off
 
