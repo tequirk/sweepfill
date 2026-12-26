@@ -64,7 +64,7 @@ The Service Provider uses these services to run the Application. Each processes 
 * [Cloudflare](https://www.cloudflare.com/privacypolicy/), which hosts sweepfill.com and runs the security check (Turnstile) when you sign in, create an account or reset your password. The check reads signals from your browser to tell people from automated sign-ups. It doesn't see your email address or password.
 * [Chrome Web Store](https://policies.google.com/privacy) and [Firefox Add-ons](https://www.mozilla.org/privacy/firefox/), from which you install the Application.
 
-Some contests are entered by email or text message instead of on a website. For an email, the Application fills in a message in your browser with the details from your profile that the contest's rules ask for, and shows it to you. When you choose to write it, it opens in your own email app, or in Gmail if you choose that, and your email provider receives what's in it from then on. You read it and send it yourself: the Application never sends an email or a text message, and the message never goes to the Service Provider.
+Some contests are entered by email or text message instead of on a website. For an email, the Application fills in a message in your browser with the details from your profile that the contest's rules ask for, and shows it to you. When you choose to write it, it opens in your own email app, or on the website of the email service your address is with or that you pick (Gmail, Outlook or Yahoo), and your email provider receives what's in it from then on. You read it and send it yourself: the Application never sends an email or a text message, and the message never goes to the Service Provider.
 
 Contest websites you open from the Application are run by their sponsors and other third parties. What you enter on them is shared with them, not with the Service Provider, and is governed by their own privacy policies and official rules.
 
@@ -102,7 +102,7 @@ The Service Provider is concerned about safeguarding the confidentiality of your
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy, and of significant changes in the Application. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of 2026-12-23
+This privacy policy is effective as of 2026-12-25
 
 ## Your Consent
 
