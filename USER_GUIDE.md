@@ -42,7 +42,9 @@ If it isn't sure, Sweepfill will ask whether you entered.
 
 ## My Contests
 
-Open **My contests** from the menu to see every contest you follow, in two tabs:
+Open **My contests** from the menu, or **See all my contests** at the end of Today, to see every contest you follow and where each one stands. Search for one by its prize or sponsor, and click it to see its details, enter it or remove it.
 
-* **Running** lists the contests you can still enter. Tick the ones you no longer want and remove them, or remove them all at once. To remove just one, you can also click its name on Today and choose **Remove from Today**.
-* **Ended** lists contests you followed that have ended, for 30 days after they end. Each one links to its official rules, which say how winners are picked and told.
+* **Still entering** lists the contests you can enter now or later. Press the **Sort** line to switch between ending soonest and by sponsor.
+* **Finished** lists the one-time contests you've entered, and contests that have ended, for 30 days after they end. Each one's official rules say how winners are picked and told.
+
+To take several off your list, press **Clean up**, tick the ones you no longer want and remove them. **Not entered in 2 weeks** picks out the ones nobody on your account has entered lately, and **Links** the ones Sweepfill doesn't have details for. If you change your mind, press **Undo** right after.
