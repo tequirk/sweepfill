@@ -26,7 +26,7 @@ Discover lists the contests you're eligible for. Follow the ones you want to ent
 
 On a paid plan, the bar at the top of Discover shows only daily, weekly, monthly or one-time contests.
 
-On a free account, Discover has two tabs instead. **Regulars** are contests you come back to and enter every day, week or month. **One-timers** you enter once and you're done. Searching covers both.
+On a free account, Discover has three tabs instead. **All** shows everything, with how often you can enter on each contest. **Regulars** are contests you come back to and enter every day, week or month. **One-timers** you enter once and you're done. Searching covers both kinds.
 
 A free account holds up to 15 regulars at a time. With 15 on your list, adding another asks which one can go. You can also add 5 one-timers a week, with 5 new ones every Monday (Eastern time). Removing a one-timer doesn't give it back, unless you added it in the last 10 minutes and haven't opened it. A paid plan has no limits.
 
