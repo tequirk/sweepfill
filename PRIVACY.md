@@ -23,7 +23,7 @@ Removing the Application from your browser deletes all of this from that browser
 When you create an account, these are stored in the Service Provider's database, hosted by Supabase:
 
 * **Your account:** your email address and password. Passwords are stored hashed, never in readable form.
-* **The contests you follow**, and when you added them.
+* **The contests you follow**, and when you added them. On a free plan, also which one-time contests you've added, when, and whether you opened them from the Application, even after you remove them. That's how the weekly limit on one-time contests is counted.
 * **Your entries:** which contest, when, and whether you ticked it yourself or the Application checked it off. If your account has a second person's profile, each entry also carries a random code saying whose it was, never their name or other details, so each of you sees what you still have to enter. Removing that person from your account deletes their entries.
 * **Your links for now, if you bring your contests in:** with a paid plan you can paste the links to the contests you already enter, or pick a spreadsheet, your exported bookmarks or a notes file. The file is read in your browser and isn't sent anywhere; only the links you add are. Links to contests that aren't in Sweepfill yet are kept on your account with their website and how often you say they run, so you can enter them from your list. Only you can see them. To add those contests to Sweepfill, the Service Provider's staff see each link and how many people have it, never who. If a link's contest can't be added, staff can mark the link to say so, with when the contest ends and how often it can be entered if they know. Once a link's contest is added, it takes the link's place on your list, and a note of which link it was is kept for 90 days, so other contests on the same page can be added for you too. If you had a contest's link before it was added, your account also keeps a record that you submitted it: the contest's name, when you added the link, and whether you were the first. It's kept so members can be thanked or rewarded for the contests they bring in. The Service Provider's staff can see that a contest came from members, not which members.
 * **Your contest history:** when a contest is deleted (30 days after it ends), a one-line summary of it is kept for you: the contest's title, sponsor and prizes, how many times you entered, and whether you marked it as won.
@@ -82,7 +82,7 @@ You can remove everything the Application keeps in your browser by removing the 
 
 ## Data Retention Policy
 
-* **Contests, your follows, entries and reports** are deleted automatically 30 days after a contest ends.
+* **Contests, your follows, one-time contests you've added, entries and reports** are deleted automatically 30 days after a contest ends.
 * **Problems you report** are deleted 30 days after the Service Provider marks them dealt with, if their contest hasn't been deleted before then.
 * **What your contest tabs showed**, if you turned on Help improve Auto check-off, is deleted from reports after 30 days.
 * **Your account, settings, contest history, daily progress, referral code, links for now and the contests you submitted** are kept until you delete your account. You can remove a link for now from your list at any time. A link for now is also deleted 30 days after its contest ends, if that date is known, or 30 days after it's marked as ended, unless you choose to keep it. Your history of entering it stays.

@@ -24,7 +24,7 @@ To delete your account and everything stored with it, open **Settings** from the
 
 Discover lists the contests you're eligible for. Follow the ones you want to enter, and skip the ones you don't so they stay out of your way.
 
-A free account can follow up to five running contests at a time.
+A free account can follow up to 15 daily, weekly and monthly contests at a time, and add 5 one-time contests a week. Removing a daily, weekly or monthly contest makes room for another. Removing a one-time contest doesn't give its add back, unless you added it in the last 10 minutes and haven't opened it. Your one-time adds renew every Monday (Eastern time). A paid plan has no limits.
 
 ## Entering Today's Contests
 
