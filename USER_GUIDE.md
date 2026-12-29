@@ -24,11 +24,15 @@ To delete your account and everything stored with it, open **Settings** from the
 
 Discover lists the contests you're eligible for. Follow the ones you want to enter, and skip the ones you don't so they stay out of your way.
 
-A free account can follow up to 15 daily, weekly and monthly contests at a time, and add 5 one-time contests a week. Removing a daily, weekly or monthly contest makes room for another. Removing a one-time contest doesn't give its add back, unless you added it in the last 10 minutes and haven't opened it. Your one-time adds renew every Monday (Eastern time). A paid plan has no limits.
+On a paid plan, the bar at the top of Discover shows only daily, weekly, monthly or one-time contests.
+
+On a free account, Discover has two tabs instead. **Regulars** are contests you come back to and enter every day, week or month. **One-timers** you enter once and you're done. Searching covers both.
+
+A free account holds up to 15 regulars at a time. With 15 on your list, adding another asks which one can go. You can also add 5 one-timers a week, with 5 new ones every Monday (Eastern time). Removing a one-timer doesn't give it back, unless you added it in the last 10 minutes and haven't opened it. A paid plan has no limits.
 
 ## Entering Today's Contests
 
-Today shows the contests you follow that are due, based on how often each contest's official rules let you enter. They're in one list, in the order to enter them: last chances first, then your daily contests, biggest prize first. Press **Start entering** and Sweepfill opens them one at a time. Fill in the form and press submit yourself, then tick it off. To enter just one, open its page from the list. The toolbar badge counts the contests still due.
+Today shows the contests you follow that are due, based on how often each contest's official rules let you enter. They're in one list, in the order to enter them: last chances first, then your daily contests, biggest prize first. On a free account, regulars and one-timers are in lists of their own, with how many one-timers you have left this week. Press **Start entering** and Sweepfill opens them one at a time. Fill in the form and press submit yourself, then tick it off. To enter just one, open its page from the list. The toolbar badge counts the contests still due.
 
 Contests you can enter any time, and links Sweepfill doesn't have the details for yet, are under **Extras** at the end. They don't count toward today.
 
