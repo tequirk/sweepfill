@@ -14,6 +14,7 @@ These are kept in your browser's extension storage and are never sent to the Ser
 * **Today's list**, saved so it opens when you're offline, plus check-offs made offline until they can be sent.
 * **The tabs you open from Today**, and what the Application noticed in them, while they're open.
 * **Contests you skip** in Discover, so they stay out of your way.
+* **What Autofill remembers of entry forms**, on a paid plan: which box on a contest's form holds which kind of detail (such as "first name"), so it fills in the same way next time.
 * **How long your recent entries took**, in seconds only (the last 30), so Today's time estimate fits how quickly you enter.
 
 Removing the Application from your browser deletes all of this from that browser. A copy of your profile kept by your browser's sync may remain in your browser account.
@@ -45,7 +46,19 @@ Auto check-off is off unless you turn it on. When it's on:
 * **To improve automatic check-off, the Application sends the Service Provider a short report** about each entry from a tab opened from Today. The report contains which contest, how the entry was recorded (automatically, confirmed by you, ticked by you, undone, or not entered), and a few yes/no answers, such as "did the page change after you pressed the button?". Unless you turn on **Help improve Auto check-off** (below), the database refuses reports containing page text, web addresses, button labels, or anything you typed. Reports are deleted when the contest is deleted.
 * **Help improve Auto check-off is off unless you turn it on**, in Settings. When the Application misses an entry of yours, the report also carries what your contest tab showed afterwards, so the Service Provider can teach the Application to recognise that contest's confirmation for everyone: short lines of text from the page (such as "Thanks for entering!"), the names of buttons you pressed, and the site of the page you landed on (such as sweeps.example.com, never the page's address). Before it leaves your browser, anything holding a detail from your profile or saved answers, an email address, a long number or a phone number is removed. The Service Provider's staff only ever see a line, button or site once at least 3 different people have reported it for the same contest, and these details are deleted after 30 days. Nothing you typed into a form is sent.
 
-Turning Auto check-off off gives the all-sites access back to your browser, and stops the reports.
+Turning Auto check-off off stops the reports. It also gives the all-sites access back to your browser, unless Autofill is on, which uses the same access.
+
+## Autofill
+
+Autofill comes with a paid plan. You can turn it on or off in Settings. When it's on:
+
+* **It needs the same all-sites access as Auto check-off**, because a contest's entry form can be on any website. Your browser asks you before the Application gets it.
+* **It only fills forms in tabs you open from the Application**, and only on the contest's own websites and the form services they use.
+* **It reads the form in your browser** to see what each box asks for, and fills in the matching details from your profile and saved answers. Neither the form nor your details are sent to the Service Provider.
+* **It never submits the form.** You check what's filled in and press submit yourself. Details filled into a contest's page are on that page as if you had typed them, so its sponsor receives them when you submit, and some websites read what's in a form before then.
+* **After an entry goes through**, your browser may save answers you typed to questions your profile doesn't cover, so they can be filled next time. You can change or remove them in Profile.
+
+Turning Autofill off gives the all-sites access back to your browser, unless Auto check-off is on.
 
 ## What the Application Does Not Do
 
@@ -54,6 +67,8 @@ Turning Auto check-off off gives the all-sites access back to your browser, and 
 * It does not use analytics or tracking services.
 * It does not run code downloaded from the internet. Everything the Application runs is in the extension your browser installed. The one exception is the security check on the sign-in screens, which is a page on sweepfill.com shown in a frame, kept apart from the extension.
 * It never submits a contest form, or sends an email or text message, for you. You always press submit or send yourself.
+
+The use of information received from Google APIs will adhere to the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), including the Limited Use requirements.
 
 ## Third Party Access
 
@@ -76,7 +91,7 @@ The Service Provider may disclose information it holds:
 
 ## Opt-Out Rights
 
-You can turn off Auto check-off at any time, which stops the reports and gives the all-sites access back to your browser. You can turn off Help improve Auto check-off at any time too, which stops sending what your contest tabs showed.
+You can turn off Auto check-off at any time, which stops the reports, and Autofill, which stops forms being filled in. With both off, the all-sites access goes back to your browser. You can turn off Help improve Auto check-off at any time too, which stops sending what your contest tabs showed.
 
 You can remove everything the Application keeps in your browser by removing the Application from your browser. To remove what's stored on the server as well, delete your account as described below.
 
@@ -102,7 +117,7 @@ The Service Provider is concerned about safeguarding the confidentiality of your
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy, and of significant changes in the Application. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of 2026-12-27
+This privacy policy is effective as of 2026-12-30
 
 ## Your Consent
 
